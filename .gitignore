@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+model/*.h5
+data/
+node_modules/
+dist/
+.DS_Store
+*.egg-info/
